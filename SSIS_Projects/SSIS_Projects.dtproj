@@ -26,11 +26,12 @@
           <SSIS:Property SSIS:Name="CreatorComputerName">DESKTOP-Q4HUSPB</SSIS:Property>
           <SSIS:Property SSIS:Name="Description">
           </SSIS:Property>
-          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAgdeJpq55SUifL+NgdkSNjAAAAAACAAAAAAAQZgAAAAEAACAAAAAljiuHu+Ucgwp09gV5kwErwbAaJFYv/1mfqaEozIYWAQAAAAAOgAAAAAIAACAAAACC6HKXmhypoBqyEDD05pBTjfsDd25vs/l8S17PJbj+LJAAAADGWTX8ZNXs+QixRK4Xxx84fWlxmks7c5csKrq/4MPyl9fQgDRpa7bjNpg3aBemhhxtlH6Tw+f17N1QwtIb2VLUGBSDjbh464yFqadetdxVXxbhwWVueFtS13CHutiQclVVX2oeRXoemsMZJR1q8KEw4pZK1xXuQMWPMCmw34qAQN3s7f/IEOvfvUzL1xmavdxAAAAAkb0mf9TRhPpwfltllBbWgompm/Nqja0zefGxfDmWMmEWqcUvwEPy0ffUthcFQeukhkIMMF5ZelVfCriHQVZbpg==</SSIS:Property>
+          <SSIS:Property SSIS:Name="PasswordVerifier" SSIS:Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAn1BnZSxPNkKv4lZrJImmlgAAAAACAAAAAAAQZgAAAAEAACAAAACTaK8a9trQVV/zpsFkUwz+h8j8UEOhiGZWLAUsxX6y4gAAAAAOgAAAAAIAACAAAACs7patteuE17Im5UpSftVgiruLr7lTkzdPFwVbw07hhJAAAAD4mCviAdRvgREBqq5qAcQ9teqjYRJ1s1HDhCvLizrRqtcw5qiN222nGp07GuIsLc9ZC9NdNl8XjGBZg0PioNhUmqSSlk7z1KgN38jh6jcSYpjLrEHJtjoSTyJqir2YIqgf9ibUPn3E+7hEGS15X6eJmCZdg/GiCCBpppdKxJDeonLjJPDkQIFm1WU2wuammVxAAAAAOs/K6O7uH0rdKL2y4r9h6wPmSbThPazDp1tMABm8Nql7rp/YunjSu+K7hNxyWlEFmSSyFsKibaGf/bRxSB9cEg==</SSIS:Property>
           <SSIS:Property SSIS:Name="FormatVersion">1</SSIS:Property>
         </SSIS:Properties>
         <SSIS:Packages>
           <SSIS:Package SSIS:Name="FirstPkg.dtsx" SSIS:EntryPoint="1" />
+          <SSIS:Package SSIS:Name="RamRam.dtsx" SSIS:EntryPoint="1" />
         </SSIS:Packages>
         <SSIS:ConnectionManagers />
         <SSIS:DeploymentInfo>
@@ -42,10 +43,10 @@
                 <SSIS:Property SSIS:Name="Name">FirstPkg</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionBuild">3</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">4</SSIS:Property>
                 <SSIS:Property SSIS:Name="VersionComments">
                 </SSIS:Property>
-                <SSIS:Property SSIS:Name="VersionGUID">{37AB0809-E544-460E-B445-48447C720E8B}</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{DB9B45CC-689C-47D4-B80F-51B7DDBBF109}</SSIS:Property>
                 <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
                 <SSIS:Property SSIS:Name="Description">
                 </SSIS:Property>
@@ -201,6 +202,23 @@
                   </SSIS:Properties>
                 </SSIS:Parameter>
               </SSIS:Parameters>
+            </SSIS:PackageMetaData>
+            <SSIS:PackageMetaData SSIS:Name="RamRam.dtsx">
+              <SSIS:Properties>
+                <SSIS:Property SSIS:Name="ID">{F53D6966-7704-4DF1-9958-277819CC1BB0}</SSIS:Property>
+                <SSIS:Property SSIS:Name="Name">Package1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMajor">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionMinor">0</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionBuild">1</SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionComments">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="VersionGUID">{C88BBE99-D201-478C-AB3E-B2B875C7D8F7}</SSIS:Property>
+                <SSIS:Property SSIS:Name="PackageFormatVersion">8</SSIS:Property>
+                <SSIS:Property SSIS:Name="Description">
+                </SSIS:Property>
+                <SSIS:Property SSIS:Name="ProtectionLevel">1</SSIS:Property>
+              </SSIS:Properties>
+              <SSIS:Parameters />
             </SSIS:PackageMetaData>
           </SSIS:PackageInfo>
         </SSIS:DeploymentInfo>
